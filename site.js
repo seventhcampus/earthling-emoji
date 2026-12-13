@@ -3,7 +3,7 @@
    ==========================================================================
    Draws the grid of faces from faces.js (written by source/build.py),
    and shows the chosen face with its downloads.
-   The owner tag and the footer come from the Elroy Project core.
+   The owner tag and the footer come from the Seventh Campus core.
 
      id="grid"       one button per face
      id="pick"       the chosen face, with a download for each size
@@ -11,7 +11,7 @@
    ========================================================================== */
 
 import { FACES, SIZES } from "./faces.js";
-import { PROJECTS, ownerLink, renderSiteFoot } from "./elroy-core.js";
+import { PROJECTS, ownerLink, renderSiteFoot } from "./seventhcampus-core.js";
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

@@ -13,7 +13,7 @@ victories. It's in the public domain: use it anywhere, for anything, with
 no credit needed.
 
 * **Creator:** Heather Succio
-* **Part of:** [Elroy Project](https://elroyproject.com)
+* **Part of:** [Seventh Campus](https://seventhcampus.com)
 * **Website:** [earthlingemoji.com](https://earthlingemoji.com), where anyone
   can choose a face and download it
 * **License:** Artwork in the public domain ([CC0 1.0](./LICENSE)); code
@@ -102,10 +102,10 @@ directly, so it never keeps a copy of its own.
 |---|---|
 | `index.html` | The landing page |
 | `site.js` | Draws the faces and their downloads |
-| `site.css` | The page's look, on top of the Elroy Project core's |
+| `site.css` | The page's look, on top of the Seventh Campus core's |
 | `colors.css` | The Earthling's colors, for the page. **Written by `build.py`**, so the colors are only ever typed there |
 | `faces.js` | The list of faces and sizes. **Written by `build.py`**, so adding or removing a face updates the page too |
-| `elroy-core.js` | The one place the code names the Elroy Project core's address (the owner, the footer, the shared look) |
+| `seventhcampus-core.js` | The one place the code names the Seventh Campus core's address (the owner, the footer, the shared look) |
 | `404.html`, `foot.js` | "Page not found", with the shared footer |
 | `images/share.jpg` | The picture shown when the site or this repository is shared |
 | `LICENSE`, `LICENSE-CODE` | The artwork's public-domain dedication (CC0), and the code's MIT license |
@@ -113,7 +113,7 @@ directly, so it never keeps a copy of its own.
 | `.github/workflows/check-links.yml`, `.lycheeignore` | The weekly link check (the core's shared one), and the sites this repository skips |
 
 A face can be linked directly: `earthlingemoji.com/?face=wink`. How every
-Elroy Project site writes and looks is in the core's VOICE.md.
+Seventh Campus site writes and looks is in the core's VOICE.md.
 
 ## Making changes
 
